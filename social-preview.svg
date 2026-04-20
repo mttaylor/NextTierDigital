@@ -1,0 +1,85 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="118" y1="48" x2="1046" y2="594" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08111F"/>
+      <stop offset="0.5" stop-color="#0B1B36"/>
+      <stop offset="1" stop-color="#05070D"/>
+    </linearGradient>
+    <linearGradient id="line" x1="175" y1="118" x2="936" y2="490" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4D9FFF"/>
+      <stop offset="1" stop-color="#00D4FF"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="778" y1="160" x2="1071" y2="507" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1E3B"/>
+      <stop offset="1" stop-color="#09101D"/>
+    </linearGradient>
+    <linearGradient id="button" x1="120" y1="516" x2="339" y2="575" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E6BE6"/>
+      <stop offset="1" stop-color="#4D9FFF"/>
+    </linearGradient>
+    <filter id="blur" x="705" y="68" width="417" height="416" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/>
+  <g opacity="0.16">
+    <path d="M0 70H1200" stroke="#4D9FFF"/>
+    <path d="M0 140H1200" stroke="#4D9FFF"/>
+    <path d="M0 210H1200" stroke="#4D9FFF"/>
+    <path d="M0 280H1200" stroke="#4D9FFF"/>
+    <path d="M0 350H1200" stroke="#4D9FFF"/>
+    <path d="M0 420H1200" stroke="#4D9FFF"/>
+    <path d="M0 490H1200" stroke="#4D9FFF"/>
+    <path d="M0 560H1200" stroke="#4D9FFF"/>
+    <path d="M90 0V630" stroke="#4D9FFF"/>
+    <path d="M180 0V630" stroke="#4D9FFF"/>
+    <path d="M270 0V630" stroke="#4D9FFF"/>
+    <path d="M360 0V630" stroke="#4D9FFF"/>
+    <path d="M450 0V630" stroke="#4D9FFF"/>
+    <path d="M540 0V630" stroke="#4D9FFF"/>
+    <path d="M630 0V630" stroke="#4D9FFF"/>
+    <path d="M720 0V630" stroke="#4D9FFF"/>
+    <path d="M810 0V630" stroke="#4D9FFF"/>
+    <path d="M900 0V630" stroke="#4D9FFF"/>
+    <path d="M990 0V630" stroke="#4D9FFF"/>
+    <path d="M1080 0V630" stroke="#4D9FFF"/>
+  </g>
+
+  <circle cx="922" cy="276" r="128" fill="#2E6BE6" opacity="0.28" filter="url(#blur)"/>
+  <circle cx="932" cy="238" r="78" fill="#00D4FF" opacity="0.16"/>
+  <circle cx="1003" cy="420" r="122" fill="#0F284A" opacity="0.72"/>
+
+  <rect x="66" y="76" width="214" height="44" rx="22" fill="#0B162A" stroke="#2B5BB4"/>
+  <text x="96" y="104" fill="#8FCCFF" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2.6">NEXTTIER DIGITAL</text>
+
+  <text x="82" y="226" fill="#F4F8FF" font-family="Arial Black, Arial, sans-serif" font-size="88" font-weight="900">WEBSITES THAT</text>
+  <text x="82" y="322" fill="url(#line)" font-family="Arial Black, Arial, sans-serif" font-size="96" font-weight="900">BUILD AUTHORITY</text>
+
+  <text x="82" y="389" fill="#D2DCEB" font-family="Arial, sans-serif" font-size="31" font-weight="400">Custom websites, branding, and digital strategy</text>
+  <text x="82" y="431" fill="#D2DCEB" font-family="Arial, sans-serif" font-size="31" font-weight="400">built to help your business stand out and win clients.</text>
+
+  <rect x="82" y="481" width="280" height="64" rx="14" fill="url(#button)"/>
+  <text x="122" y="522" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="28" font-weight="700">nexttierdigitalco.com</text>
+
+  <g>
+    <rect x="762" y="117" width="350" height="395" rx="24" fill="url(#panel)" stroke="#2D66D7" stroke-opacity="0.5" stroke-width="2"/>
+    <rect x="790" y="146" width="294" height="24" rx="12" fill="#0B162A"/>
+    <circle cx="816" cy="158" r="6" fill="#FF5F57"/>
+    <circle cx="838" cy="158" r="6" fill="#FEBC2E"/>
+    <circle cx="860" cy="158" r="6" fill="#28C840"/>
+    <rect x="790" y="196" width="294" height="122" rx="18" fill="#09111F" stroke="#204D9E" stroke-opacity="0.65"/>
+    <text x="820" y="237" fill="#4D9FFF" font-family="Courier New, monospace" font-size="18">hero.title =</text>
+    <text x="820" y="268" fill="#7DD3A8" font-family="Courier New, monospace" font-size="18">"Build authority online"</text>
+    <text x="820" y="309" fill="#4D9FFF" font-family="Courier New, monospace" font-size="18">conversion.mode =</text>
+    <text x="820" y="340" fill="#7DD3A8" font-family="Courier New, monospace" font-size="18">"high intent leads"</text>
+
+    <rect x="790" y="347" width="294" height="137" rx="18" fill="#0A1425"/>
+    <rect x="818" y="377" width="238" height="16" rx="8" fill="#18345E"/>
+    <rect x="818" y="406" width="186" height="16" rx="8" fill="#143769"/>
+    <rect x="818" y="435" width="220" height="16" rx="8" fill="#1B4A8A"/>
+    <rect x="818" y="467" width="132" height="11" rx="5.5" fill="#00D4FF" opacity="0.8"/>
+  </g>
+
+  <text x="82" y="586" fill="#76A9D6" font-family="Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="1.6">DESIGN  |  BRANDING  |  DIGITAL STRATEGY</text>
+</svg>
